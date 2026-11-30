@@ -113,7 +113,27 @@
                 <label for="favoriteColor">Cor favorita:</label>
                 <input type="color" id="favoriteColor" name="userFavoriteColor">
             </fieldset>
-
+            <br>
+            <fieldset>
+                <legend>Opinião</legend>
+                <p>O que acha da qualidade do nosso serviço?</p>
+                <input type="radio" id="otimo" name="userServiceQuality" value="otima">
+                <label for="otimo">Ótima</label>
+                <br>
+                <input type="radio" id="boa" name="userServiceQuality" value="boa">
+                <label for="boa">Boa</label>
+                <br>
+                <input type="radio" id="regular" name="userServiceQuality" value="regular">
+                <label for="regular">Regular</label>
+                <br>
+                <input type="radio" id="ruim" name="userServiceQuality" value="ruim">
+                <label for="ruim">Ruim</label>
+                <br>
+                </select>
+                <label for="comment">Comentário:</label>
+                <textarea id="comment" name="userComment" placeholder="Digite seu comentário aqui..."></textarea>
+            </fieldset>
+                
 
 
             <button type="submit">Enviar</button>
