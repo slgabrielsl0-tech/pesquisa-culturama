@@ -116,15 +116,21 @@
             <br>
             <fieldset>
                 <legend>Opinião</legend>
-                <label for="Satisfaction">Satisfação:</label>
-                <select id="Satisfaction" name="userSatisfaction">
-                    <option value="otima">Ótima</option>
-                    <option value="boa">Boa</option>
-                    <option value="regular">Regular</option>
-                    <option value="ruim">Ruim</option>
+                <p>O que acha da qualidade do nosso serviço?</p>
+                <input type="radio" id="otimo" name="userServiceQuality" value="otima">
+                <label for="otimo">Ótima</label>
+                <br>
+                <input type="radio" id="boa" name="userServiceQuality" value="boa">
+                <label for="boa">Boa</label>
+                <br>
+                <input type="radio" id="regular" name="userServiceQuality" value="regular">
+                <label for="regular">Regular</label>
+                <br>
+                <input type="radio" id="ruim" name="userServiceQuality" value="ruim">
+                <label for="ruim">Ruim</label>
                 </select>
                 <label for="comment">Comentário:</label>
-                <textarea id="comment" name="userComment"></textarea>
+                <textarea id="comment" name="userComment" placeholder="Digite seu comentário aqui..."></textarea>
             </fieldset>
                 
 
